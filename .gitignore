@@ -1,0 +1,14 @@
+# Personal files: never commit these
+my-job-profile.md
+*profile*.md
+!job-application-filler/references/profile-template.md
+Job Applications/
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.csv
+.env
+.DS_Store
+*.zip
+*.skill
